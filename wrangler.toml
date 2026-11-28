@@ -6,7 +6,3 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0089b78617864b58a933a5a2128a2a82"
-
-[[routes]]
-pattern = "node.20010419.xyz"
-custom_domain = true
