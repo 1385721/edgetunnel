@@ -6,3 +6,7 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0089b78617864b58a933a5a2128a2a82"
+
+[[custom_domains]]
+domain = "node.20010419.xyz"
+zone_id = "7b64379d4cd964eebe38938394d62f86"
